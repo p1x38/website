@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://wsxzaq127.github.io/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container header__container">
+            <div class="logo">
+                <img src="img_style\img.png" alt="">
+                <p>PORTFOLIO</p>
+            </div>
+            <ul class="header__list">
+                <li class="header__item">
+                    <a href="#">Main</a>
+                </li>
+                <li class="header__item">
+                    <a href="#">About author</a>
+                </li>
+                <li class="header__item">
+                    <a href="#">Video</a>
+                </li>
+                <li class="header__item">
+                    <a href="#">Gallery</a>
+                </li>
+                <li class="header__item">
+                    <a href="contact.html">Contacts</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <img class="hero__container" src="img_style\img(1).png" alt="">
+                <div class="hero__content">
+                    <h1 class="hero__title">I am Alexander Zvidincev</h1>
+                    <p class="hero__text">
+                        i like 3d modeling in blender, also making videos and programming in python and html
+                    </p>
+                    <a href="https://t.me/SeaFlanker" class="hero__link">contact me or smth</a>
+                </div>
+            </div>
+        </section>
+        <section class="about">
+            <div class="container about__container">
+                <h2>bout me</h2>
+                <div class="about__content">
+                    <div class="about__info">
+                        <h3 class="about__title">My skills</h3>
+                        <ul class="about__list">
+                            <li class="about__item">
+                                <h4 class="about__subtitle">python</h4>
+                                <div class="progress">
+                                    <div class="progress1"></div>
+                                </div>
+                            </li>
+                            <li class="about__item">
+                                <h4 class="about__subtitle">blender</h4>
+                                <div class="progress">
+                                    <div class="progress2"></div>
+                                </div>
+                            </li>
+                            <li class="about__item">
+                                <h4 class="about__subtitle">html and css</h4>
+                                <div class="progress">
+                                    <div class="progress3"></div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <img src="img_style\img-group.png" alt="my photo" class="about__img">
+                </div>
+            </div>
+        </section>
+
+        <section class="video">
+            <div class="container video__container">
+                <h2>video</h2>
+                <div class="video__content">
+                    <iframe src="https://www.youtube.com/embed/xb1u_hnlliY?si=rOQ9e5N7n6Hyho68"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery">
+            <h2>gallery</h2>
+            <ul class="gallery__list">
+                <li class="gallery__item">
+                    <a href="img\Bottle.png" class="lightzoom">
+                        <img class="gallery__img" src="img\Bottle.png" alt="">
+                    </a>
+                </li>
+
+                <li class="gallery__item">
+                    <a href="img\Can.png" class="lightzoom">
+                        <img class="gallery__img" src="img\Can.png" alt="">
+                    </a>
+                </li>
+
+                <li class="gallery__item">
+                    <a href="img\pic3.png" class="lightzoom">
+                        <img class="gallery__img" src="img\pic3.png" alt="">
+                    </a>
+                </li>
+
+                <li class="gallery__item">
+                    <a href="img\part9.png" class="lightzoom">
+                        <img class="gallery__img" src="img\part9.png" alt="">
+                    </a>
+                </li>
+
+                <li class="gallery__item">
+                    <a href="img\Screenshot_35.png" class="lightzoom">
+                        <img class="gallery__img" src="img\Screenshot_35.png" alt="">
+                    </a>
+                </li>
+
+                <li class="gallery__item">
+                    <a href="img\Screenshot_37.png" class="lightzoom">
+                        <img class="gallery__img" src="img\Screenshot_37.png" alt="">
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer__container">
+            <div class="footer__content">
+                <h3 class="footer__title">Alexander Zvidincev</h3>
+                <h3 class="about__text">No copyrights reserved</h3>
+            </div>
+            <ul class="footer__list">
+                <li class="footer__item">
+                    <a href="https://discord.com/users/pix_elll." target="_blank">
+                        <img src="img_style\discord.png" alt="">
+                    </a>
+                </li>
+                <li class="footer__item2">
+                    <a href="https://steamcommunity.com/profiles/76561199725746453/" target="_blank">
+                        <img src="img_style\steam.png" alt="">
+                    </a>
+                </li>
+                <li class="footer__item3">
+                    <a href="https://t.me/SeaFlanker" target="_blank">
+                        <img src="img_style\telegram.png" alt="">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="https://wsxzaq127.github.io/lightzoom.js"></script>
+    <script type="text/javascript">
+        jQuery('.lightzoom').lightzoom({ speed: 400, viewTitle: true, isWindowClickClosing: true });
+    </script>
+
+</body>
+
+</html>
